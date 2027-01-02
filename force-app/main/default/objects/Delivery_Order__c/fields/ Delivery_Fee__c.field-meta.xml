@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField>
+    <fullName> Delivery_Fee__c</fullName>
+    <type>Currency</type>
+    <precision>18</precision>
+    <scale>0</scale>
+    <inlineHelpText/>
+    <required>false</required>
+    <description>this is fee realated</description>
+    <label>Delivery Charge (INR)</label>
+    <securityClassification>Internal</securityClassification>
+</CustomField>
