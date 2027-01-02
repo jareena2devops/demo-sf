@@ -7,6 +7,6 @@
     <inlineHelpText/>
     <required>false</required>
     <description>this is fee realated</description>
-    <label>Delivery Fee</label>
+    <label>Delivery Charge (INR)</label>
     <securityClassification>Internal</securityClassification>
 </CustomField>
